@@ -13,10 +13,15 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.preprocessing import StandardScaler
 
 
-DATA_PATH = os.path.join("data", "business_revenue_regression_10000-1.csv")
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA_PATH = os.path.join(
+    PROJECT_ROOT,
+    "data",
+    "business_revenue_regression_10000-1.csv",
+)
 TARGET = "Annual_Revenue_USD"
-MODELS_DIR = "models"
-OUTPUTS_DIR = "outputs"
+MODELS_DIR = os.path.join(PROJECT_ROOT, "models")
+OUTPUTS_DIR = os.path.join(PROJECT_ROOT, "outputs")
 RANDOM_STATE = 42
 
 
